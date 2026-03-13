@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(254, 203, 0);
+}
+
+#marge {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background-color: #015f98;
+    border-radius: 100%;
+    width: auto;
+    height: auto;
+}
+
+#maggie {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background-color: #ff8bee;
+    border-radius: 100%;
+    width: auto;
+    height: auto;
+}
+
+#homer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background-color: #ff00bf;
+    border-radius: 100%;
+    width: auto;
+    height: auto;
+}
+
+#bart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background-color: #d40202;
+    border-radius: 100%;
+    width: auto;
+    height: auto;
+}
+
+#lisa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background-color: #fb9905;
+    border-radius: 100%;
+    width: auto;
+    height: auto;
+}
+
+img {
+    width: 50%;
+    height: auto;
+}
+
+.font-style {
+    text-align: center;
+
+}
+
+@font-face {
+    font-family: MyFirstTitleFont;
+    src: url(../fonts/Simpsonfont.otf);
+}
+
+.font-style {
+    font-family: MyFirstTitleFont;
+    color: #000000;
+    font-size: 50px;
+}
+
+@font-face {
+    font-family: MyFirstParagraphFont;
+    src: url(../fonts/akbar.ttf);
+}
+
+.font-style-paragraph {
+    font-family: MyFirstParagraphFont;
+    color: #ffffff;
+    font-size: 20px;
+}
